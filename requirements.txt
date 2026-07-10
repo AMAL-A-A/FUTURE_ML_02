@@ -1,0 +1,9 @@
+# To install the following use
+# pip install -r requirements.txt
+
+pandas
+numpy
+matplotlib
+nltk
+scikit-learn
+joblib
